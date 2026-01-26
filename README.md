@@ -1,6 +1,6 @@
 # Hi 👋, I'm Camtus
 
-- 🌱 I'm currently learning ** I’m currently learning at University of Information Technology**
+- 🌱 I'm currently learning University of Information Technology
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
