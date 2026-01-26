@@ -14,5 +14,5 @@
 
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=TuTTC&show_icons=true&locale=en" alt="TuTTC" /></p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=TuTTC&" alt="TuTTC" /></p>
+<p><img align="center" /></p>
 
